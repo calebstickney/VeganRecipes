@@ -104,7 +104,7 @@ window.SITE_DATA = {
         "Freshly cracked black pepper",
         "Cooking spray or oil for the pans",
         "For each sandwich:",
-        "1 English muffin or bun",
+        "Focaccia or sourdough bread",
         "1 1/2 tofu patties",
         "2 slices vegan ham",
         "2 quarters of a vegan cheese slice"
