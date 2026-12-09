@@ -90,7 +90,7 @@ window.SITE_DATA = {
       ],
       "ingredients": [
         "Tofu egg patties:",
-        "3–4 blocks firm or extra-firm tofu",
+        "4 blocks extra-firm tofu",
         "Water (just enough to blend)",
         "1/2 cup nutritional yeast (nooch) per block of tofu",
         "Turmeric (enough for the yellow color, but not too much or it tastes like dirt)",
@@ -123,7 +123,7 @@ window.SITE_DATA = {
         "Cut the cheese slices into quarters.",
         "Build each sandwich with 1 1/2 tofu patties, 2 slices of ham and 2 quarters of cheese."
       ],
-      "notes": "Don't crowd the pans, or the patties steam instead of getting a firm outside. Spread them over 2–3 baking sheets.\n\nFor freezer sandwiches, bake the patties on the firmer side so they hold up to freezing and reheating. Let them cool 5–10 minutes before moving them.\n\nIf the patties keep falling apart, blending in some all-purpose flour (about 1 1/2 cups for 3 blocks) and a little cornstarch helps hold them together.",
+      "notes": "Don't crowd the pans, or the patties steam instead of getting a firm outside. Spread them over 2–3 baking sheets.\n\nFor freezer sandwiches, bake the patties on the firmer side so they hold up to freezing and reheating. Let them cool 5–10 minutes before moving them.\n\nIf the patties keep falling apart, blending in some all-purpose flour (about 2 cups for 4 blocks) and a little cornstarch helps hold them together.",
       "photos": [],
       "updated": "2026-12-09"
     },
