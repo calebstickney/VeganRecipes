@@ -77,11 +77,11 @@ window.SITE_DATA = {
       "id": "breakfast-sandwiches",
       "title": "Breakfast Sandwiches",
       "category": "breakfast",
-      "description": "Our big-batch freezer breakfast sandwiches: baked tofu 'egg' patties with vegan ham and cheese. Makes enough for 24.",
+      "description": "Our big-batch freezer breakfast sandwiches: baked tofu egg patties with vegan ham and cheese. Makes 24 sandwiches.",
       "image": "",
       "prepTime": "30 min",
       "cookTime": "About 1 hour",
-      "servings": "24",
+      "servings": "24 sandwiches",
       "tags": [
         "big-batch",
         "freezer-friendly",
