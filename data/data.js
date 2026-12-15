@@ -1142,45 +1142,39 @@ window.SITE_DATA = {
       "id": "potato-casserole",
       "title": "Potato Casserole",
       "category": "dinner",
-      "description": "Cheesy, creamy potato casserole with a crunchy topping.",
+      "description": "Mommsen family potato casserole: hash browns in a creamy, cheesy sauce under a crunchy cornflake topping.",
       "image": "",
-      "prepTime": "20 min",
-      "cookTime": "50 min",
-      "servings": "8",
+      "prepTime": "15 min",
+      "cookTime": "45–55 min",
+      "servings": "10–12",
       "tags": [
         "holiday",
-        "comfort-food"
+        "comfort-food",
+        "family-recipe",
+        "make-ahead"
       ],
       "ingredients": [
-        "2 lb Yukon gold potatoes, thinly sliced or diced",
-        "3 tbsp vegan butter",
-        "1/2 onion, finely diced",
-        "2 cloves garlic, minced",
-        "3 tbsp flour",
-        "2 cups unsweetened plant milk",
-        "1/4 cup nutritional yeast",
-        "1 cup shredded vegan cheddar",
-        "1 tsp salt",
-        "1/2 tsp black pepper",
-        "1/2 tsp smoked paprika",
+        "1 bag (about 30 oz) frozen shredded hash brown potatoes, thawed",
+        "1 small can (10.5 oz) vegan cream of mushroom soup",
+        "1 1/2 cups vegan sour cream",
+        "1 1/2 cups shredded vegan cheese (cheddar is best, mozzarella works)",
+        "1/4 cup vegan butter or margarine, melted",
+        "Salt, to taste",
+        "Black pepper, to taste",
         "Topping:",
-        "1 cup panko or crushed crackers",
-        "2 tbsp melted vegan butter",
-        "Chopped chives"
+        "2 cups cornflakes, crushed",
+        "2 tbsp vegan butter, melted"
       ],
       "steps": [
-        "Heat the oven to 375°F (190°C) and grease a 9x13 dish.",
-        "Parboil the potatoes in salted water for 5 minutes, then drain.",
-        "Melt the butter and cook the onion 4 minutes, then the garlic for 1 minute.",
-        "Whisk in the flour for 1 minute, then slowly whisk in the milk and simmer until thickened.",
-        "Stir in the nutritional yeast, cheese, salt, pepper and paprika until smooth.",
-        "Fold in the potatoes and spread in the dish.",
-        "Mix the panko with melted butter and sprinkle on top. Cover with foil and bake 30 minutes, then uncover and bake 15–20 minutes more until golden.",
-        "Top with chives."
+        "Heat the oven to 400°F (200°C) and grease a 9x13\" pan.",
+        "Mix the soup, sour cream, cheese, melted butter, salt and pepper in a large bowl.",
+        "Fold in the hash browns and spread evenly in the pan.",
+        "Toss the crushed cornflakes with the melted butter and sprinkle over the top.",
+        "Bake 45–55 minutes, until bubbly at the edges and golden on top."
       ],
-      "notes": "",
+      "notes": "Check the cornflakes are vegan: some brands add vitamin D3 from lanolin. For vegan cream of mushroom soup, look for a condensed plant-based brand, or make a quick version: cook 1 cup chopped mushrooms in 2 tbsp vegan butter, stir in 2 tbsp flour, then 3/4 cup plant milk, and simmer until thick. Can be assembled the day before; add the cornflake topping just before baking.",
       "photos": [],
-      "updated": "2026-10-24"
+      "updated": "2026-12-15"
     },
     {
       "id": "stuffed-mushrooms",
