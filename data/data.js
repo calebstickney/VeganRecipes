@@ -1216,42 +1216,43 @@ window.SITE_DATA = {
     },
     {
       "id": "brownies",
-      "title": "Brownies",
+      "title": "Sweet Potato Brownies",
       "category": "desserts",
-      "description": "Fudgy, crackly-topped chocolate brownies.",
+      "description": "Fudgy chocolate brownies made with canned sweet potato, almond butter and maple syrup.",
       "image": "",
-      "prepTime": "15 min",
-      "cookTime": "30 min",
+      "prepTime": "10 min",
+      "cookTime": "23–28 min (plus 1 hour cooling)",
       "servings": "16",
       "tags": [
         "chocolate",
-        "baking"
+        "baking",
+        "sweet-potato"
       ],
       "ingredients": [
-        "1/2 cup vegan butter",
-        "1 cup sugar",
-        "1/4 cup brown sugar",
-        "2 tbsp ground flaxseed mixed with 5 tbsp water (rest 5 minutes)",
-        "1/4 cup plant milk",
-        "2 tsp vanilla",
-        "3/4 cup all-purpose flour",
-        "1/2 cup cocoa powder",
-        "1/2 tsp baking powder",
-        "1/2 tsp salt",
-        "3/4 cup vegan chocolate chips"
+        "1 can mashed sweet potato (sweet potato purée)",
+        "2 1/2 tbsp flour",
+        "1 cup unsweetened almond butter",
+        "2 flax eggs (2 tbsp ground flaxseed mixed with 5 tbsp water, rested 5 minutes)",
+        "2/3 cup pure maple syrup",
+        "2 tsp pure vanilla extract",
+        "2/3 cup cocoa powder",
+        "1/2 tsp baking soda",
+        "1 tsp sea salt",
+        "1 cup vegan chocolate chips, plus extra for the top if you like"
       ],
       "steps": [
-        "Heat the oven to 350°F (175°C) and line an 8x8 pan with parchment.",
-        "Melt the butter and whisk in both sugars until glossy.",
-        "Whisk in the flax mixture, milk and vanilla.",
-        "Sift in the flour, cocoa, baking powder and salt and fold until just combined.",
-        "Fold in the chocolate chips and spread in the pan.",
-        "Bake 25–30 minutes until the edges are set and the center is just barely firm.",
-        "Cool completely before cutting (they firm up as they cool)."
+        "Heat the oven to 350°F (175°C) and line a 9-inch square baking pan with parchment paper.",
+        "Mix the flax eggs and let them sit 5 minutes to thicken.",
+        "In a large bowl, stir the sweet potato, almond butter, flax eggs, maple syrup and vanilla until well combined.",
+        "Stir in the cocoa powder, baking soda, sea salt and flour until a thick, creamy batter forms (no need for a separate bowl).",
+        "Stir in the chocolate chips until evenly mixed.",
+        "Spread the batter evenly in the pan. Sprinkle extra chocolate chips on top if you like.",
+        "Bake on the center rack 23–28 minutes: 23 minutes for fudgy, gooey brownies, longer for cakey ones. With a digital thermometer in the center, aim for 165°F for fudgy or 180°F for cakey.",
+        "Cool completely, at least 1 hour, before slicing. You can cut them sooner, but the slices won’t hold together as well."
       ],
-      "notes": "",
+      "notes": "Use canned sweet potato purée (plain, not sweet potato pie filling or candied yams in syrup). Check the chocolate chips are dairy-free.",
       "photos": [],
-      "updated": "2026-10-24"
+      "updated": "2026-12-17"
     },
     {
       "id": "maple-syrup-cookies",
